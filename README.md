@@ -1,4 +1,4 @@
-# Anticoagulation stewardship in ambulatorio: dal sospetto alla prescrizione
+# Anticoagulation stewardship in ambulatorio
 
 Strumento web a scopo **formativo e organizzativo** per facilitare la gestione del sospetto di trombosi (TVP ed EP) e della trombosi venosa superficiale nel setting della Medicina Generale della Regione Veneto.
 
